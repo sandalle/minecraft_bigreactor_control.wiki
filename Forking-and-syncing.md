@@ -1,4 +1,5 @@
 Some links to help with forking, keeping your fork in sync, and making a pull request for me to merge your changes
+
 1. [Create a fork](https://guides.github.com/activities/forking/index.html)
 1. [Configuring a remote fork (required before syncing a fork)](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
 1. [Syncing a Fork](https://help.github.com/articles/syncing-a-fork/)
