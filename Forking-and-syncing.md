@@ -3,7 +3,7 @@ Some links to help with forking, keeping your fork in sync, and making a pull re
 ## [Create a fork](https://guides.github.com/activities/forking/index.html)
 ## [Configuring a remote fork (required before syncing a fork)](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
 
-`git remote add upstream git@github.com/sandalle/minecraft_bigreactor_control.git`
+`git remote add upstream git@github.com:sandalle/minecraft_bigreactor_control.git`
 
 ## [Syncing a Fork](https://help.github.com/articles/syncing-a-fork/)
 
